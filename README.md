@@ -8,6 +8,6 @@ Orginal Mod Author; Aryx3D - https://github.com/Aryx3D
 
 Copyright Aryx 2025; No unauthorised redistribution of this mod, or any of its contents, is permitted; Enforceable through DMCA. Mod.io uploads are not possible due to scripting, and will be removed.
 
-### Orinal Readme
+### Original Readme
 
 A collection of powerful, busted, and downright insane weaponry brought to you by Madame Camina herself.
